@@ -1,3 +1,3 @@
-#Day 4 Action Item
+# Day 4 Action Item
 ## Credit Card Fraud Detection
 Credit cards offer you a line of credit that can be used to make purchases, balance transfers and/or cash advances and requiring that you pay back the loan amount in the future. When using a credit card, you will need to make at least the minimum payment every month by the due date on the balance. Since we use it daily it's important to maintain a secure system to detect fraud. The recommended algorithm to use in this particular situation is SVM. We use it as there're clear differences between the two classes of processes we deal with genuine and fraud transactions and also memory efficient. 
